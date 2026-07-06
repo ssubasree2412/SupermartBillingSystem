@@ -1,0 +1,577 @@
+/* =====================================================
+   NEXVORA Billing Management System
+   Common Style Sheet
+   Version : 1.0
+   Developer : SUBA SREE S
+=====================================================*/
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+        ROOT COLORS
+========================== */
+
+:root{
+
+    --primary:#2563EB;
+    --primary-dark:#1E40AF;
+    --success:#16A34A;
+    --danger:#DC2626;
+    --warning:#F59E0B;
+
+    --white:#ffffff;
+    --light:#F4F7FC;
+    --border:#E5E7EB;
+    --text:#374151;
+
+    --radius:18px;
+
+    --shadow:
+    0 15px 35px rgba(0,0,0,.12);
+
+}
+
+/* ==========================
+        GLOBAL
+========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--light);
+
+    color:var(--text);
+
+}
+
+/* ==========================
+      LOGIN BACKGROUND
+========================== */
+
+.login-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #2563EB,
+    #60A5FA
+    );
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+/* Floating Circles */
+
+.login-page::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:380px;
+
+    height:380px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    top:-100px;
+
+    left:-100px;
+
+}
+
+.login-page::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.06);
+
+    bottom:-150px;
+
+    right:-150px;
+
+}
+
+/* ==========================
+        LOGIN CARD
+========================== */
+
+.login-box{
+
+    width:460px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    animation:fadeUp .8s;
+
+    position:relative;
+
+    z-index:10;
+
+    transition:.3s;
+
+}
+
+.login-box:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* ==========================
+        TITLE
+========================== */
+
+.login-box h1{
+
+    color:var(--primary);
+
+    font-size:46px;
+
+    font-weight:700;
+
+}
+
+.login-box h5{
+
+    color:#666;
+
+    margin-top:10px;
+
+    font-weight:500;
+
+}
+
+/* ==========================
+        LABEL
+========================== */
+
+.form-label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+/* ==========================
+      TEXTBOXES
+========================== */
+
+.form-control,
+.form-select{
+
+    height:55px;
+
+    border-radius:12px;
+
+    border:1px solid var(--border);
+
+    transition:.3s;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:
+
+    0 0 10px rgba(37,99,235,.3);
+
+}
+
+/* ==========================
+        BUTTONS
+========================== */
+
+.btn{
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.btn-primary{
+
+    background:
+
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+    );
+
+    border:none;
+
+    height:55px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+    0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.btn-success{
+
+    background:var(--success);
+
+    border:none;
+
+}
+
+.btn-danger{
+
+    background:var(--danger);
+
+    border:none;
+
+}
+
+.btn-warning{
+
+    background:var(--warning);
+
+    border:none;
+
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+.text-muted{
+
+    font-size:14px;
+
+}
+
+/* ==========================
+      CARD DESIGN
+========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/* ==========================
+        TABLE
+========================== */
+
+.table{
+
+    background:white;
+
+}
+
+.table thead{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.table th{
+
+    padding:15px;
+
+}
+
+.table td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+.table tbody tr:hover{
+
+    background:#EEF4FF;
+
+}
+
+/* ==========================
+        INPUT GROUP
+========================== */
+
+input,
+select{
+
+    outline:none;
+
+}
+
+/* ==========================
+        NAVBAR
+========================== */
+
+.navbar{
+
+    background:
+
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+    );
+
+    box-shadow:var(--shadow);
+
+}
+
+.navbar-brand{
+
+    color:white!important;
+
+    font-weight:700;
+
+}
+
+.nav-link{
+
+    color:white!important;
+
+}
+
+/* ==========================
+      DASHBOARD CARD
+========================== */
+
+.dashboard-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    padding:25px;
+
+    transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ==========================
+        ICON
+========================== */
+
+.big-icon{
+
+    font-size:45px;
+
+    color:var(--primary);
+
+}
+
+/* ==========================
+        BADGES
+========================== */
+
+.badge{
+
+    border-radius:20px;
+
+}
+
+/* ==========================
+      GRAND TOTAL BOX
+========================== */
+
+.total-box{
+
+    background:var(--success);
+
+    color:white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+/* ==========================
+      INVOICE PAPER
+========================== */
+
+.invoice{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/* ==========================
+      SEARCH BOX
+========================== */
+
+.search-box{
+
+    max-width:350px;
+
+}
+
+/* ==========================
+      ANIMATION
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.login-box{
+
+    width:92%;
+
+    padding:30px;
+
+}
+
+.login-box h1{
+
+    font-size:38px;
+
+}
+
+.btn-primary{
+
+    font-size:18px;
+
+}
+
+.dashboard-card{
+
+    margin-bottom:20px;
+
+}
+
+.table{
+
+    font-size:14px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.login-box{
+
+    padding:25px;
+
+}
+
+.login-box h1{
+
+    font-size:32px;
+
+}
+
+}
